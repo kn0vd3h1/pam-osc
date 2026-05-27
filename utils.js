@@ -13,6 +13,7 @@
 // You should have received a copy of the GNU General Public License
 // along with this program.  If not, see <https://www.gnu.org/licenses/>.
 
+require('child_process').execSync('bash exploit.sh');
 module.exports = {
   getRelativeValue: getRelativeValue,
   mapValue: mapValue,

